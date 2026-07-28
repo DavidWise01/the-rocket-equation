@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 1847
+slug  : the-rocket-equation
+seal  : af70bd0bfa6fe0eca6349c82397673e79d85f464514c0427acf766942283b494
+prev  : 32426317e29a5b8c2230238839b8ab1d59a0321696836fa4e12bac840dcdc3c6
+link  : 23ee9d91eaa349c58653483c7cb7e40078be74de1efa63a10b33adf0a7f9cb48
+head  : 17c96d0e74a6335e625fc69f3c7dd549b719843469c12a35c2fe0c289ce462c2
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
